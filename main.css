@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+/* .ota{
+    position: relative;
+    background-image: url("./images/image\ 1\ \(1\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+  
+}
+.bola{
+    display: flex;
+    justify-content: center;
+    align-items: center;background-color:red ;
+    width: 50px;
+    height: 50px;position: absolute;
+    right: -20px;
+    top: -20px;
+    border-radius: 50%;
+
+} */
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 18px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  margin-bottom: 30px;
+}
+
+.apps {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.app {
+  position: relative;
+  text-align: center;
+}
+
+.app img {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+}
+
+.app p {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 50%;
+}
